@@ -2,6 +2,9 @@
 
 A dashboard showing who on the team is available. Flask, SQLite and plain HTML, CSS and JavaScript.
 
+## Deployed Link
+https://earnest-pasca-fcbca4.netlify.app
+
 ## Setup and run
 Needs Python 3.9 or newer.
 
